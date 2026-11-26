@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+    <title>AI Bookmark Manager Privacy Policy</title>
+    <style>
+      body {
+        margin: 3rem auto;
+        padding: 0 1.25rem;
+        max-width: 45rem;
+        font:
+          1rem/1.65 system-ui,
+          sans-serif;
+        color: #17213d;
+      }
+      h1,
+      h2 {
+        line-height: 1.2;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>AI Bookmark Manager Privacy Policy</h1>
+      <h2>Data on your device</h2>
+      <p>
+        AI Bookmark Manager uses Chrome bookmarks and local browsing history to
+        organize bookmarks and show visit information. Its bookmark index,
+        derived metadata, saved snapshots, and job records are stored in
+        IndexedDB in your Chrome profile. Settings and any API key you supply
+        are kept in local Chrome extension storage.
+      </p>
+      <h2>Optional AI services</h2>
+      <p>
+        AI is disabled by default. When you enable it, AI features use the
+        endpoint you configure. Summary generation and directory reorganization
+        send relevant bookmark metadata or page excerpts. If you enable vector
+        search, the extension may also send search terms or current page text
+        for matching. New bookmarks can be processed automatically when the
+        corresponding setting is enabled. If you supply an API key, the
+        extension uses it to authenticate those requests. The provider's privacy
+        policy applies to data sent to its service. Local search and
+        organization work without an AI provider.
+      </p>
+      <h2>Link health checks</h2>
+      <p>
+        Link health checks contact the saved websites directly. Those sites
+        receive ordinary network request information, such as the requested URL
+        and your IP address.
+      </p>
+      <h2>Optional GitHub Gist sync</h2>
+      <p>
+        GitHub Gist sync is disabled unless you supply a GitHub Personal Access
+        Token. When you upload, pull, or enable scheduled sync, the extension
+        communicates directly with GitHub's Gist API to store or read your
+        bookmark metadata (summaries, tags, excerpts, health status) and
+        optional bookmark tree snapshot in a private Gist. Embeddings, AI API
+        keys, and your GitHub token are never uploaded to the Gist. GitHub's
+        privacy policy applies to data stored in your Gist.
+      </p>
+      <h2>Developer data collection</h2>
+      <p>
+        The extension has no developer-hosted servers or telemetry. The
+        developer does not receive your bookmarks, browsing history, page
+        content, or API key and does not sell or share your data.
+      </p>
+      <p>
+        The extension's use of information from Chrome APIs adheres to the
+        Chrome Web Store User Data Policy, including its Limited Use
+        requirements.
+      </p>
+      <h2>Deleting extension data</h2>
+      <p>
+        You can remove a saved API key in extension settings. Uninstalling the
+        extension removes its local storage from that Chrome profile. Your
+        Chrome bookmarks remain in Chrome.
+      </p>
+    </main>
+  </body>
+</html>
